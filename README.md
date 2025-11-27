@@ -1,9 +1,12 @@
-**📱 Multi-Country Phone Number Generator**
+# 📱 Multi-Country Phone Number Generator
 Generate Valid Phone Numbers for Multiple Countries
 
-**Built with Python & C#**
+<img width="1259" height="709" alt="phone gentrator" src="https://github.com/user-attachments/assets/5f927553-dad5-430f-b13e-d723164479d9" />
 
-**🌍 Overview**
+
+## Built with Python & C#
+
+## 🌍 Overview
 
 The Multi-Country Phone Number Generator is a developer-friendly tool designed to generate valid, formatted phone numbers for multiple countries.
 -It is useful for:
@@ -17,7 +20,7 @@ The Multi-Country Phone Number Generator is a developer-friendly tool designed t
 
 This project includes both a Python version and a C# version, making it easy to use across platforms.
 
-**✨ Features**
+## ✨ Features
 🔢 1. Generate Phone Numbers for Multiple Countries
 
 Supports popular regions such as:
@@ -67,7 +70,7 @@ Console output
 
 (Optional based on your features — tell me if you want this section customized.)
 
-**🧠 How It Works**
+## 🧠 How It Works
 
 The generator:
 
@@ -76,7 +79,7 @@ Loads or uses an internal list of country codes and number formats
 Randomly generates valid digits based on each country's format
 
 
-▶ Usage
+## ▶ Usage
 🔹 Python version
 python generator.py
 
@@ -94,7 +97,7 @@ JSON-based country-code mapping
 
 Random number generation
 
-🤝 Contributing
+## 🤝 Contributing
 
 Want to improve the generator or add more countries?
 Contributions are welcome!
@@ -111,11 +114,11 @@ Add API version
 
 Add unit tests
 
-📜 License
+## 📜 License
 
 This project is licensed under the MIT License.
 
-**👨‍💻 Author**
+## 👨‍💻 Author
 
 **Sajjad Academy
 Software Developer — Python, C#, AI Tools
